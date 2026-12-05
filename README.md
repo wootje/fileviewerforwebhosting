@@ -110,3 +110,5 @@ See [CHANGELOG.md](CHANGELOG.md) for v2.1.0 and earlier changes and the [v2.1.0 
 ## License and asset rights
 
 No license was supplied with the original project archive. No new license is declared by this packaging step. The included logo and legacy PNG icons are carried over from the supplied source; their provenance and redistribution permissions have not been independently established. The repository owner should verify the rights to these assets and choose an appropriate license before public distribution. A publicly visible repository alone does not grant permission to reuse its contents.
+
+<img src="https://img.shields.io/github/downloads/wootje/fileviewerforwebhosting/total.svg"></img>
