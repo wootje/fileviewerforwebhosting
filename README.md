@@ -8,6 +8,8 @@ FileViewer provides a compact directory listing with file-type icons, search, fi
 
 **Version 2.0.3 · PHP 8.1+ · No database required**
 
+Just extract to the root folder of your web-server or directory you want to use as root.
+
 ## Screenshots
 
 ### Desktop — dark mode
