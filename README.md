@@ -1,4 +1,4 @@
-# FileViewer
+# File Viewer for webhosting
 
 <img src="fileviewer/logo.png" alt="FileViewer logo" width="64" align="right">
 
